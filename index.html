@@ -1,0 +1,172 @@
+ <!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JavaScript Mini Projects Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">JS Mini Projects</div>
+      <nav class="menu">
+        <button data-target="calc" class="menu-item active">1. Calculator</button>
+        <button data-target="counter" class="menu-item">2. Counter</button>
+        <button data-target="todo" class="menu-item">3. To-Do</button>
+        <button data-target="clock" class="menu-item">4. Digital Clock</button>
+        <button data-target="temp" class="menu-item">5. Temp Converter</button>
+        <button data-target="guess" class="menu-item">6. Guess Game</button>
+        <button data-target="colors" class="menu-item">7. Random Color</button>
+        <button data-target="quiz" class="menu-item">8. Quiz App</button>
+        <button data-target="stopwatch" class="menu-item">9. Stopwatch</button>
+        <button data-target="notes" class="menu-item">10. Notes</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="themeToggle" class="icon-btn" title="Toggle theme">🌗</button>
+        <button id="collapseBtn" class="icon-btn" title="Toggle sidebar">☰</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <h1 id="pageTitle">Calculator</h1>
+      </header>
+
+      <section class="content">
+
+<!-- Simple-Calculator -->
+        <article id="calc" class="card panel active">
+          <h2> Simple-Calculator </h2>
+          <div class="row">
+            <input id="calc-first" type="number" placeholder="first number">
+            <input id="calc-second" type="number" placeholder="second number">
+          </div>
+          <div class="row gap">
+            <button class="calc-op" data-op="add">+</button>
+            <button class="calc-op" data-op="sub">-</button>
+            <button class="calc-op" data-op="mul">×</button>
+            <button class="calc-op" data-op="div">÷</button>
+          </div>
+          <div class="result" id="calc-result">Result: --</div>
+        </article>
+
+<!-- counter -->
+        <article id="counter" class="card panel">
+          <h2> Counter</h2>
+          <div class="counter-wrap">
+            <button id="counter-decr">-</button>
+            <div id="counter-value">0</div>
+            <button id="counter-incr">+</button>
+          </div>
+          <div class="row">
+            <button id="counter-reset">Reset</button>
+          </div>
+        </article>
+
+        <!-- To-do-List -->
+        <article id="todo" class="card panel">
+          <h2> To-Do-List</h2>
+          <div class="row">
+            <input id="todo-input" placeholder="Add New Mission...">
+            <button id="todo-add">Add</button>
+          </div>
+          <ul id="todo-list" class="list"></ul>
+        </article>
+<!-- Digital-Clock -->
+        <article id="clock" class="card panel">
+          <h2>Digital Clock</h2>
+          <div id="clock-display" class="big"></div>
+        </article>
+
+<!-- confert -->
+        <article id="temp" class="card panel">
+          <h2>Convert</h2>
+          <div class="row">
+            <input id="temp-input" type="number" placeholder="Value">
+            <select id="temp-from">
+              <option value="C">°C</option>
+              <option value="F">°F</option>
+            </select>
+            <select id="temp-to">
+              <option value="F">°F</option>
+              <option value="C">°C</option>
+            </select>
+          </div>
+          <button id="temp-convert">Convert</button>
+          <div class="result" id="temp-result"></div>
+        </article>
+
+<!-- Guess-Game -->
+        <article id="guess" class="card panel">
+          <h2> Guess Number</h2>
+          <input id="guess-input" type="number" placeholder="خمّن رقم 1 - 100">
+          <div class="row gap">
+            <button id="guess-check">Check</button>
+            <button id="guess-reset">Restart</button>
+          </div>
+          <div id="guess-msg" class="result"></div>
+          <div id="guess-tries" class="muted"></div>
+        </article>
+
+<!-- Random-Color-Generator -->
+        <article id="colors" class="card panel">
+          <h2>Random-Color-Generator</h2>
+          <div id="color-box" class="color-box"></div>
+          <div id="color-code">#000000</div>
+          <div class="row gap">
+            <button id="color-gen">Generate</button>
+            <button id="color-copy">Copy</button>
+          </div>
+        </article>
+<!-- Simple-Quiz-App -->
+        <article id="quiz" class="card panel">
+          <h2>Simple-Quiz-App</h2>
+          <div id="quiz-start">
+            <p>For Start the Quiz press Start</p>
+            <button id="quiz-start-btn">Start</button>
+          </div>
+          <div id="quiz-area" style="display:none;">
+            <div id="quiz-question" class="question"></div>
+            <div id="quiz-answers" class="answers"></div>
+            <button id="quiz-next" style="display:none;">Next</button>
+          </div>
+          <div id="quiz-result" style="margin-top:12px;"></div>
+        </article>
+
+<!-- Stop-Watch -->
+        <article id="stopwatch" class="card panel">
+          <h2>Stopwatch </h2>
+          <div id="sw-display" class="big">00:00:00</div>
+          <div class="row gap">
+            <button id="sw-start">Start</button>
+            <button id="sw-stop">Stop</button>
+            <button id="sw-reset">Reset</button>
+          </div>
+        </article>
+<!-- NoteApp -->
+
+        <article id="notes" class="card panel">
+          <h2>Notes App </h2>
+          <textarea id="notes-input" placeholder="Write a Note..."></textarea>
+          <div class="row">
+            <button id="notes-add">Add Note</button>
+            <button id="notes-clear">Clear All</button>
+          </div>
+          <div id="notes-list" class="notes-list"></div>
+        </article>
+
+      </section>
+
+      <footer class="footer">Made with ❤️ — JavaScript Mini Projects</footer>
+    </main>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html> 
+
+
+
